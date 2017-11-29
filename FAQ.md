@@ -1,5 +1,5 @@
 ## What Languages does this repo support? 
-C#
+This bot is written in C#. You can check out the Node.js version from samples available in the Bot Builder Repo (https://github.com/Microsoft/BotBuilder-Samples/tree/master/Node)
 
 ## What version of the bot framework does it use? 
 The most recent one. 
